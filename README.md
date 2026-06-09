@@ -1,4 +1,4 @@
-# ai-harness
+# [ai-harness](https://github.com/ljo3/ai-harness)
 
 A Python implementation of a browser-driving LLM agent and a multi-model eval harness.
 
